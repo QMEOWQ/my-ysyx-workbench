@@ -1,0 +1,36 @@
+# 明确排除：不随仓库上传
+hello.c
+hello.o
+mythought.md
+watchpoint.h
+
+# 构建产物与缓存
+build/
+*.o
+*.a
+*.elf
+*.bin
+*.vcd
+*.log
+include/config
+include/generated
+.config.old
+__pycache__/
+*.pyc
+*~
+
+# 原有白名单规则
+*.*
+*
+!*/
+!/nemu/*
+!/nexus-am/*
+!/nanos-lite/*
+!/navy-apps/*
+!/npc/*
+!/am-kernels/*
+!/fceux-am/*
+!Makefile
+!README.md
+!.gitignore
+!init.sh
